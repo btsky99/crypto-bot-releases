@@ -1,2 +1,2 @@
-last release: v22.8.20-bin-m1fix17135
-utc: 2026-12-01T16:04:28.970531+00:00
+last release: v22.8.20-bin-selfswap17139
+utc: 2026-12-01T17:32:36.381951+00:00
